@@ -95,7 +95,7 @@ The project's visual direction draws inspiration from:
 - Frutiger Aero design
 - Y2K-era digital interfaces
 - Nature and technology themes
-- Magical-girl media
+- Magical girl media
 - Bright colors, glossy surfaces, and dreamy environments
 
 All characters, story elements, and original artwork belong to their respective creators.
