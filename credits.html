@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Credits | Fruity-ger Aero</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+    <a class="logo" href="index.html">
+        <img src="images/logo.png" alt="Fruity-ger Aero logo">
+        <span>FruLuxe Guardians</span>
+    </a>
+    <button class="menu-toggle" aria-label="Open navigation"
+            aria-expanded="false">☰</button>
+    <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="guardians.html">Guardians</a>
+        <a href="world.html">World</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="play.html">Play</a>
+        <a href="devlog.html">Devlog</a>
+        <a class="active" href="credits.html">Credits</a>
+    </nav>
+    <button class="music-toggle" id="musicToggle"
+            aria-pressed="false">♫ Music: OFF</button>
+</header>
+
+<main>
+    <section class="page-banner">
+        <p class="eyebrow">Made with creativity and care</p>
+        <h1>Credits & Acknowledgments</h1>
+        <p>Recognizing the inspirations, tools, and resources.</p>
+    </section>
+
+    <section class="section">
+        <article class="glass-card">
+            <h2>Project Creator</h2>
+            <p>Created as an original ATEC capstone project by Cassandra Cadena-Morales.</p>
+        </article>
+
+        <article class="glass-card">
+            <h2>Creative Inspirations</h2>
+            <p>
+                Magical girl storytelling, visual novels,
+                early 2000s interface design, and Frutiger Aero.
+            </p>
+        </article>
+
+        <article class="glass-card">
+            <h2>Software and Tools</h2>
+            <p>
+                Visual Studio Code, Adobe Photoshop, Twine,
+                and Ren'Py.
+            </p>
+        </article>
+
+        <article class="glass-card">
+            <h2>Asset Acknowledgments</h2>
+            <li>Music for main menu: Logging in by Xploshi</li>
+            <li>Background music for school scene: Spring colors by Takeshi Abo</li>
+            <li>Transformation music: aero_pop by Aaron M</li>
+            <li>Music for school fountain: Sneaky Snitch by Kevin MacLeod</li>
+            <li>Music for first threat: Lost in the Abyss by Infinity Frequencies</li>
+        </article>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <p>© <span class="copyright-year"></span> Fruity-ger Aero</p>
+    <p>An original visual novel and capstone project.</p>
+</footer>
+
+<audio id="backgroundMusic" loop preload="none">
+    <source src="audio/16 - Photo Channel - Slideshow (Scenic).mp3" type="audio/mpeg">
+</audio>
+<audio id="menuSound" preload="auto">
+    <source src="audio/chimes.mp3" type="audio/mpeg">
+</audio>
+<audio id="clickSound" preload="auto">
+    <source src="audio/start-click.mp3" type="audio/mpeg">
+</audio>
+</body>
+</html>

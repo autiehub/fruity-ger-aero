@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Devlog | Fruity-ger Aero</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+    <a class="logo" href="index.html">
+        <img src="images/logo.png" alt="Fruity-ger Aero logo">
+        <span>FruLuxe Guardians</span>
+    </a>
+    <button class="menu-toggle" aria-label="Open navigation"
+            aria-expanded="false">☰</button>
+    <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="guardians.html">Guardians</a>
+        <a href="world.html">World</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="play.html">Play</a>
+        <a class="active" href="devlog.html">Devlog</a>
+        <a href="credits.html">Credits</a>
+    </nav>
+    <button class="music-toggle" id="musicToggle"
+            aria-pressed="false">♫ Music: OFF</button>
+</header>
+
+<main>
+    <section class="page-banner">
+        <p class="eyebrow">Behind the scenes</p>
+        <h1>Development Log</h1>
+        <p>Follow the creative and technical process.</p>
+    </section>
+
+    <section class="section">
+        <div class="timeline">
+            <article class="timeline-item">
+                <h2>01 — Concept Development</h2>
+                <p>
+                    Establishing the story concept, themes,
+                    characters, setting, and visual direction.
+                </p>
+            </article>
+
+            <article class="timeline-item">
+                <h2>02 — Visual Development</h2>
+                <p>
+                    Creating character designs, magical brooches,
+                    backgrounds, color palettes, and visual assets.
+                </p>
+            </article>
+
+            <article class="timeline-item">
+                <h2>03 — Story and Writing</h2>
+                <p>
+                    Writing the first chapter, dialogue, character
+                    introductions, and branching choices in Twine.
+                </p>
+            </article>
+
+            <article class="timeline-item">
+                <h2>04 — Game Development</h2>
+                <p>
+                    Developing the final visual novel experience
+                    in Ren'Py, including scenes and interactions.
+                </p>
+            </article>
+
+            <article class="timeline-item">
+                <h2>05 — Website Development</h2>
+                <p>
+                    Building the promotional and portfolio website
+                    with HTML, CSS, and JavaScript.
+                </p>
+            </article>
+
+            <article class="timeline-item">
+                <h2>06 — Testing and Presentation</h2>
+                <p>
+                    Testing the game and website, revising content,
+                    and preparing the final capstone presentation.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <section class="section feature-panel">
+        <h2>Tools and Software</h2>
+        <div class="info-grid">
+            <article class="glass-card">
+                <h3>Twine</h3>
+                <p>Story structure and branching narrative prototype.</p>
+            </article>
+            <article class="glass-card">
+                <h3>Ren'Py</h3>
+                <p>Final visual novel implementation.</p>
+            </article>
+            <article class="glass-card">
+                <h3>Visual Studio Code</h3>
+                <p>Website development and coding.</p>
+            </article>
+            <article class="glass-card">
+                <h3>Adobe Photoshop</h3>
+                <p>Artwork, backgrounds, and image editing.</p>
+            </article>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <p>© <span class="copyright-year"></span> Fruity-ger Aero</p>
+    <p>An original visual novel and capstone project.</p>
+</footer>
+
+<audio id="backgroundMusic" loop preload="none">
+    <source src="audio/16 - Photo Channel - Slideshow (Scenic).mp3" type="audio/mpeg">
+</audio>
+<audio id="menuSound" preload="auto">
+    <source src="audio/chimes.mp3" type="audio/mpeg">
+</audio>
+<audio id="clickSound" preload="auto">
+    <source src="audio/start-click.mp3" type="audio/mpeg">
+</audio>
+</body>
+</html>

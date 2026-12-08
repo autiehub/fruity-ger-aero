@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Play | Fruity-ger Aero</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+    <a class="logo" href="index.html">
+        <img src="images/logo.png" alt="Fruity-ger Aero logo">
+        <span>FruLuxe Guardians</span>
+    </a>
+    <button class="menu-toggle" aria-label="Open navigation"
+            aria-expanded="false">☰</button>
+    <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="guardians.html">Guardians</a>
+        <a href="world.html">World</a>
+        <a href="gallery.html">Gallery</a>
+        <a class="active" href="play.html">Play</a>
+        <a href="devlog.html">Devlog</a>
+        <a href="credits.html">Credits</a>
+    </nav>
+    <button class="music-toggle" id="musicToggle"
+            aria-pressed="false">♫ Music: OFF</button>
+</header>
+
+<main>
+    <section class="page-banner">
+        <p class="eyebrow">Your adventure begins here</p>
+        <h1>Play Fruity-ger Aero</h1>
+        <p>Step into the first chapter of the story.</p>
+    </section>
+
+    <section class="section play-panel">
+        <h2>Chapter One: The Beginning</h2>
+        <img class="play-image" src="images/transformation.jpg"
+             alt="Fruity-ger Aero story artwork">
+        <p>
+            Four students. Four mysterious brooches.
+            One unexpected discovery.
+        </p>
+        <p>
+            Explore the opening chapter, meet the characters,
+            and discover the beginning of their magical journey.
+        </p>
+
+        <!-- Replace this URL with your published Twine game link. -->
+        <a class="button" href="https://twinery.org/2/#/stories/a16086a0-086a-499d-9581-50cccfc9abb8/play" target="_blank"
+           rel="noopener noreferrer">Start Playing</a>
+        
+        <h2>Start Your Adventure</h2>
+
+        <div class="game-container">
+
+            <iframe
+                id="renpyGame"
+                src="http://127.0.0.1:8042/index.html"
+                title="Fruity-ger Aero Ren'Py Visual Novel"
+                allowfullscreen
+                loading="lazy">
+            </iframe>
+        </div>
+        
+        <!-- Game controls -->
+
+        <div class="game-actions">
+
+            <a
+                class="button"
+                href="http://127.0.0.1:8042/index.html"
+                target="_blank"
+                rel="noopener noreferrer">
+                Open Game in New Tab
+            </a>
+
+            <button
+                class="button"
+                type="button"
+                onclick="document.getElementById('renpyGame').src =
+                document.getElementById('renpyGame').src;">
+                Restart Game
+            </button>
+
+        </div>
+
+        <p class="game-note">
+            For the best experience, use a desktop browser
+            and allow the game to finish loading.
+        </p>
+
+    </section>
+</main>
+
+<footer class="site-footer">
+    <p>© <span class="copyright-year"></span> Fruity-ger Aero</p>
+    <p>An original visual novel and capstone project.</p>
+</footer>
+
+<audio id="backgroundMusic" loop preload="none">
+    <source src="audio/16 - Photo Channel - Slideshow (Scenic).mp3" type="audio/mpeg">
+</audio>
+<audio id="menuSound" preload="auto">
+    <source src="audio/chimes.mp3" type="audio/mpeg">
+</audio>
+<audio id="clickSound" preload="auto">
+    <source src="audio/start-click.mp3" type="audio/mpeg">
+</audio>
+</body>
+</html>

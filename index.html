@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fruity-ger Aero | Home</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+    <a class="logo" href="index.html">
+        <img src="images/logo.png" alt="Fruity-ger Aero logo">
+        <span>FruLuxe Guardians</span>
+    </a>
+
+    <button class="menu-toggle" aria-label="Open navigation"
+            aria-expanded="false">☰</button>
+
+    <nav class="nav-links">
+        <a class="active" href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="guardians.html">Guardians</a>
+        <a href="world.html">World</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="play.html">Play</a>
+        <a href="devlog.html">Devlog</a>
+        <a href="credits.html">Credits</a>
+    </nav>
+
+    <button class="music-toggle" id="musicToggle"
+            aria-pressed="false">♫ Music: OFF</button>
+</header>
+
+<main>
+    <section class="hero">
+        <div class="hero-content">
+            <p class="eyebrow">A magical girl visual novel</p>
+            <h1>Fruity-ger Aero</h1>
+            <p class="tagline">Four girls. Four fruits. One city to protect.</p>
+            <p>
+                A mysterious power is awakening in Los Angeles.
+                Four students discover that their lives are about
+                to become something extraordinary.
+            </p>
+            <div class="hero-buttons">
+                <a class="button" href="play.html">Discover the Story</a>
+                <a class="button button-light" href="guardians.html">
+                    Meet the Guardians
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section intro-section">
+        <p class="eyebrow">Welcome to their world</p>
+        <h2>Where Magic Meets Nature</h2>
+        <p>
+            At Hollywood Boarding School, four girls find magical
+            fruit brooches that connect them to extraordinary powers.
+            Together, they must protect their city from supernatural
+            threats while navigating school life, friendship, and
+            unexpected discoveries.
+        </p>
+    </section>
+
+    <section class="section">
+        <h2>Meet the Four Guardians</h2>
+
+        <div class="character-grid">
+            <article class="character-card">
+                <img src="images/kycie.png" alt="Kycie Levi">
+                <h3>Kycie Levi</h3>
+                <p>Strawberry Guardian</p>
+                <a href="guardians.html#kycie">Meet Kycie</a>
+            </article>
+
+            <article class="character-card">
+                <img src="images/savannah.png" alt="Savannah De Leon">
+                <h3>Savannah De Leon</h3>
+                <p>Banana Guardian</p>
+                <a href="guardians.html#savannah">Meet Savannah</a>
+            </article>
+
+            <article class="character-card">
+                <img src="images/ruby.png" alt="Ruby da Silva">
+                <h3>Ruby da Silva</h3>
+                <p>Coconut Guardian</p>
+                <a href="guardians.html#ruby">Meet Ruby</a>
+            </article>
+
+            <article class="character-card">
+                <img src="images/alani.png" alt="Alani Kealoha">
+                <h3>Alani Kealoha</h3>
+                <p>Orange Guardian</p>
+                <a href="guardians.html#alani">Meet Alani</a>
+            </article>
+        </div>
+    </section>
+
+    <section class="section feature-panel">
+        <h2>Explore Fruity-ger Aero</h2>
+        <p>
+            Discover the characters, explore their world, view the
+            artwork, and learn about the development of this capstone
+            project.
+        </p>
+        <a class="button" href="about.html">Learn More</a>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <p>© <span class="copyright-year"></span> Fruity-ger Aero</p>
+    <p>An original visual novel and capstone project.</p>
+</footer>
+
+<audio id="backgroundMusic" loop preload="none">
+    <source src="audio/16 - Photo Channel - Slideshow (Scenic).mp3" type="audio/mpeg">
+</audio>
+<audio id="menuSound" preload="auto">
+    <source src="audio/chimes.mp3" type="audio/mpeg">
+</audio>
+<audio id="clickSound" preload="auto">
+    <source src="audio/start-click.mp3" type="audio/mpeg">
+</audio>
+
+</body>
+</html>

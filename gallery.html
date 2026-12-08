@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Fruity-ger Aero</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+    <script src="js/gallery.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+    <a class="logo" href="index.html">
+        <img src="images/logo.png" alt="Fruity-ger Aero logo">
+        <span>FruLuxe Guardians</span>
+    </a>
+    <button class="menu-toggle" aria-label="Open navigation"
+            aria-expanded="false">☰</button>
+    <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="guardians.html">Guardians</a>
+        <a href="world.html">World</a>
+        <a class="active" href="gallery.html">Gallery</a>
+        <a href="play.html">Play</a>
+        <a href="devlog.html">Devlog</a>
+        <a href="credits.html">Credits</a>
+    </nav>
+    <button class="music-toggle" id="musicToggle"
+            aria-pressed="false">♫ Music: OFF</button>
+</header>
+
+<main>
+    <section class="page-banner">
+        <p class="eyebrow">A collection of artwork</p>
+        <h1>Gallery</h1>
+        <p>Explore the visual identity and artwork of Fruity-ger Aero.</p>
+    </section>
+
+    <section class="section">
+        <div class="gallery-grid">
+            <button class="gallery-item" data-image="images/gallery-01.jpg"
+                    aria-label="View gallery image one">
+                <img src="images/gallery-01.jpg" alt="Gallery artwork one">
+            </button>
+
+            <button class="gallery-item" data-image="images/gallery-02.jpg"
+                    aria-label="View gallery image two">
+                <img src="images/gallery-02.jpg" alt="Gallery artwork two">
+            </button>
+
+            <button class="gallery-item" data-image="images/gallery-03.jpg"
+                    aria-label="View gallery image three">
+                <img src="images/gallery-03.jpg" alt="Gallery artwork three">
+            </button>
+
+            <button class="gallery-item"
+                    data-image="images/transformation.jpg"
+                    aria-label="View transformation artwork">
+                <img src="images/transformation.jpg"
+                     alt="Transformation artwork">
+            </button>
+
+            <button class="gallery-item" data-image="images/school.jpg"
+                    aria-label="View school artwork">
+                <img src="images/school.jpg" alt="Hollywood Boarding School">
+            </button>
+
+            <button class="gallery-item"
+                    data-image="images/los-angeles.jpg"
+                    aria-label="View Los Angeles artwork">
+                <img src="images/los-angeles.jpg" alt="Los Angeles skyline">
+            </button>
+        </div>
+    </section>
+
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+        <button class="lightbox-close" aria-label="Close image">×</button>
+        <img id="lightboxImage" src="" alt="Expanded gallery artwork">
+    </div>
+</main>
+
+<footer class="site-footer">
+    <p>© <span class="copyright-year"></span> Fruity-ger Aero</p>
+    <p>An original visual novel and capstone project.</p>
+</footer>
+
+<audio id="backgroundMusic" loop preload="none">
+    <source src="audio/16 - Photo Channel - Slideshow (Scenic).mp3" type="audio/mpeg">
+</audio>
+<audio id="menuSound" preload="auto">
+    <source src="audio/chimes.mp3" type="audio/mpeg">
+</audio>
+<audio id="clickSound" preload="auto">
+    <source src="audio/start-click.mp3" type="audio/mpeg">
+</audio>
+</body>
+</html>
