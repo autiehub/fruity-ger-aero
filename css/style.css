@@ -845,3 +845,91 @@ footer p {
         right: 8px;
     }
 }
+
+
+/* =====================================
+   MOBILE HAMBURGER MENU
+===================================== */
+
+.menu-toggle {
+    display: none;
+    background: linear-gradient(
+        145deg,
+        #b9f0fa,
+        #79d9ef,
+        #35a9d0
+    );
+    color: #287e9d;
+    border: 2px solid white;
+    border-radius: 15px;
+    width: 48px;
+    height: 44px;
+    font-size: 25px;
+    cursor: pointer;
+    box-shadow:
+        0 4px 10px rgba(40, 126, 157, 0.2),
+        inset 0 2px 5px rgba(255, 255, 255, 0.8);
+    transition: 0.25s ease;
+}
+
+.menu-toggle:hover {
+    transform: scale(1.05);
+}
+
+.menu-toggle:active {
+    transform: scale(0.95);
+}
+
+
+/* MOBILE NAVIGATION */
+
+@media screen and (max-width: 768px) {
+
+    .site-header {
+        position: relative;
+        
+    }
+
+    .menu-toggle {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+        padding: 18px;
+        background: rgba(185, 230, 208, 0.96);
+        backdrop-filter: blur(12px);
+        border: 2px solid white;
+        border-radius: 0 0 20px 20px;
+        box-shadow: 0 8px 18px rgba(40, 126, 157, 0.18);
+        z-index: 1000;
+    }
+
+    .nav-links.open {
+        display: flex;
+    }
+
+    .nav-links a {
+        display: block;
+        text-align: center;
+        padding: 12px;
+        border-radius: 12px;
+        background: rgba(255, 255, 255, 0.65);
+        color: #287e9d;
+        text-decoration: none;
+    }
+
+    .nav-links a:hover {
+        background: #ffffff;
+    }
+}

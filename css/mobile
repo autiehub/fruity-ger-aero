@@ -1,0 +1,79 @@
+/* =====================================
+   MOBILE VERSION
+   ===================================== */
+
+@media screen and (max-width: 768px) {
+
+    .site-header {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        align-items: center;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        grid-column: 1 / -1;
+        width: 100%;
+    }
+
+    .nav-links.open {
+        display: flex;
+    }
+
+    .character-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .hero {
+        padding: 50px 20px;
+    }
+
+    .button {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .game-container {
+        width: 100%;
+        max-width: 100%;
+    }
+}
+
+
+/* =====================================
+   SMALL PHONE VERSION
+   ===================================== */
+
+@media screen and (max-width: 480px) {
+
+    .character-grid,
+    .gallery-grid,
+    .fruit-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 1.7rem;
+    }
+
+    .site-logo img {
+        max-width: 160px;
+    }
+
+    body {
+        font-size: 14px;
+    }
+}
