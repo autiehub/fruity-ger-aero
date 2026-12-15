@@ -74,7 +74,7 @@ document.addEventListener("DOMContentLoaded", () => {
             playSound(clickSound);
         });
     });
-    
+
     // COPYRIGHT YEAR
     document.querySelectorAll(".copyright-year").forEach(element => {
         element.textContent = new Date().getFullYear();
@@ -92,29 +92,3 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
 });
-
-// RESTART REN'PY GAME
-const restartButton = document.getElementById("restartGameButton");
-const gameFrame = document.getElementById("renpyGame");
-
-if (restartButton && gameFrame) {
-    
-    restartButton.addEventListener("click", () => {
-        
-        console.log("Restarting Fruity-ger Aero...");
-        
-        restartButton.disabled = true;
-        restartButton.textContent = "↻ Restarting...";
-
-        // Reload the embedded game
-        gameFrame.contentWindow.location.reload();
-
-        // Restore button after a short delay
-        setTimeout(() => {
-            restartButton.disabled = false;
-            restartButton.textContent = "↻ Restart Game";
-        }, 2000);
-
-    });
-
-}
