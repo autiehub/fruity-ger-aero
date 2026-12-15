@@ -94,37 +94,27 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 
 // RESTART REN'PY GAME
-    document.addEventListener("DOMContentLoaded", () => {
+const restartButton = document.getElementById("restartGameButton");
+const gameFrame = document.getElementById("renpyGame");
+
+if (restartButton && gameFrame) {
+    
+    restartButton.addEventListener("click", () => {
         
-        const restartButton =
-            document.getElementById("restartGameButton");
-            
-        const gameFrame =
-            document.getElementById("renpyGame");
-
-    const gameURL =
-        "https://autiehub.github.io/fruity-ger-aero-renpy/FruityGerAero-1.0-web/index.html";
-
-    if (restartButton && gameFrame) {
+        console.log("Restarting Fruity-ger Aero...");
         
-        restartButton.addEventListener("click", () => {
-            
-            console.log("Restart button clicked!");
-            
-            restartButton.textContent = "↻ Restarting...";
-            
-            gameFrame.src = gameURL + "?restart=" + Date.now();
-            
-            gameFrame.onload = () => {
-                restartButton.textContent = "↻ Restart Game";
-            };
-        
-        });
+        restartButton.disabled = true;
+        restartButton.textContent = "↻ Restarting...";
 
-    } else {
-        console.error(
-            "Restart button or Ren'Py iframe could not be found."
-        );
-    }
+        // Reload the embedded game
+        gameFrame.contentWindow.location.reload();
 
-});
+        // Restore button after a short delay
+        setTimeout(() => {
+            restartButton.disabled = false;
+            restartButton.textContent = "↻ Restart Game";
+        }, 2000);
+
+    });
+
+}
