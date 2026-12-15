@@ -75,6 +75,21 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     });
 
+    
+    // RESTART REN'PY GAME
+    function restartGame() {
+        const game = document.getElementById("renpyGame");
+        
+        if (game) {
+            const gameURL = game.src;
+            game.src = "about:blank";
+            
+            setTimeout(() => {
+                game.src = gameURL;
+            }, 100);
+        }
+    }
+    
     // COPYRIGHT YEAR
     document.querySelectorAll(".copyright-year").forEach(element => {
         element.textContent = new Date().getFullYear();
