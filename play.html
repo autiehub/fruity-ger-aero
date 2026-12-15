@@ -57,12 +57,13 @@
         <h2>Start Your Adventure</h2>
 
         <div class="game-container">
+
             <iframe
                 id="renpyGame"
-                src="https://autiehub.github.io/fruity-ger-aero-renpy/FruityGerAero-1.0-web/index.html"
-                title="Fruity-ger Aero Game"
-                allow="autoplay; fullscreen"
-                allowfullscreen>
+                src="https://autiehub.github.io/fruity-ger-aero-renpy/"
+                title="Fruity-ger Aero Ren'Py Visual Novel"
+                allowfullscreen
+                loading="lazy">
             </iframe>
         </div>
         
@@ -72,17 +73,18 @@
 
             <a
                 class="button"
-                href="https://autiehub.github.io/fruity-ger-aero-renpy/FruityGerAero-1.0-web/index.html"
+                href="https://autiehub.github.io/fruity-ger-aero-renpy/"
                 target="_blank"
                 rel="noopener noreferrer">
                 Open Game in New Tab
             </a>
 
             <button
-                id="restartGameButton"
                 class="button"
-                type="button">
-                ↻ Restart Game
+                type="button"
+                onclick="document.getElementById('renpyGame').src =
+                document.getElementById('renpyGame').src;">
+                Restart Game
             </button>
 
         </div>
