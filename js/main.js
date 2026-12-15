@@ -94,13 +94,37 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 
 // RESTART REN'PY GAME
-    function restartGame() {
-        const game = document.getElementById("renpyGame");
+    document.addEventListener("DOMContentLoaded", () => {
         
-        if (!game) {
-            console.error("Game iframe not found!");
-            return;
-        }
+        const restartButton =
+            document.getElementById("restartGameButton");
+            
+        const gameFrame =
+            document.getElementById("renpyGame");
+
+    const gameURL =
+        "https://autiehub.github.io/fruity-ger-aero-renpy/FruityGerAero-1.0-web/index.html";
+
+    if (restartButton && gameFrame) {
         
-        game.src = "https://autiehub.github.io/fruity-ger-aero-renpy/FruityGerAero-1.0-web/index.html?restart=" + Date.now();
+        restartButton.addEventListener("click", () => {
+            
+            console.log("Restart button clicked!");
+            
+            restartButton.textContent = "↻ Restarting...";
+            
+            gameFrame.src = gameURL + "?restart=" + Date.now();
+            
+            gameFrame.onload = () => {
+                restartButton.textContent = "↻ Restart Game";
+            };
+        
+        });
+
+    } else {
+        console.error(
+            "Restart button or Ren'Py iframe could not be found."
+        );
     }
+
+});
