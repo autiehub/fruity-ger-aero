@@ -74,21 +74,6 @@ document.addEventListener("DOMContentLoaded", () => {
             playSound(clickSound);
         });
     });
-
-    
-    // RESTART REN'PY GAME
-    function restartGame() {
-        const game = document.getElementById("renpyGame");
-        
-        if (game) {
-            const gameURL = game.src;
-            game.src = "about:blank";
-            
-            setTimeout(() => {
-                game.src = gameURL;
-            }, 100);
-        }
-    }
     
     // COPYRIGHT YEAR
     document.querySelectorAll(".copyright-year").forEach(element => {
@@ -107,3 +92,15 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
 });
+
+// RESTART REN'PY GAME
+    function restartGame() {
+        const game = document.getElementById("renpyGame");
+        
+        if (!game) {
+            console.error("Game iframe not found!");
+            return;
+        }
+        
+        game.src = "https://autiehub.github.io/fruity-ger-aero-renpy/FruityGerAero-1.0-web/index.html?restart=" + Date.now();
+    }
