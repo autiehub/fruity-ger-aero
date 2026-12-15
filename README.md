@@ -4,7 +4,7 @@
 
 ## 🌐 About the Project
 
-**Fruity-ger Aero | FruLuxe Guardians** is an original creative project inspired by the Frutiger Aero aesthetic, magical-girl stories, and interactive visual novels.
+**Fruity-ger Aero | FruLuxe Guardians** is an original creative project inspired by the Frutiger Aero aesthetic, magical girl stories, and interactive visual novels.
 
 The project combines nostalgic digital design, nature-inspired visuals, colorful environments, and storytelling to create an immersive experience.
 
@@ -51,8 +51,6 @@ fruity-ger-aero/
 │
 └── README.md
 ```
-
-*Additional folders and files may be added as development continues.*
 
 ## 🚀 View the Website
 
