@@ -1,6 +1,6 @@
 # 🍃 Fruity-ger Aero | FruLuxe Guardians
 
-*A Frutiger Aero-inspired magical-girl visual novel set in a fantasy version of Los Angeles.*
+*A Frutiger Aero-inspired magical girl visual novel set in a fantasy version of Los Angeles.*
 
 ## 🌐 About the Project
 
